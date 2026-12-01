@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harshit Kumar · Links</title>
+<meta name="description" content="Where to find Harshit online: GitHub, Instagram, Letterboxd, Serializd, Spotify and Pinterest.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎞️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #1a1530;
+    --surface: #251e44;
+    --ink: #efeaff;
+    --muted: #a79fc8;
+    --line: #3a3162;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f1eefb;
+      --surface: #ffffff;
+      --ink: #1d1738;
+      --muted: #5e5780;
+      --line: #d9d2f0;
+      color-scheme: light;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { background: var(--bg); }
+  body {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.5;
+    display: flex;
+    justify-content: center;
+    padding: 56px 20px 40px;
+  }
+  main { width: 100%; max-width: 560px; }
+
+  h1 {
+    font-family: "Bricolage Grotesque", "Arial Black", Impact, sans-serif;
+    font-weight: 800;
+    font-size: clamp(3.4rem, 15vw, 5.6rem);
+    line-height: 0.92;
+    letter-spacing: -0.03em;
+  }
+  .tagline {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 1.05rem;
+    max-width: 38ch;
+  }
+
+  ul { list-style: none; padding: 0; margin: 44px 0 0; display: grid; gap: 10px; }
+
+  a.link {
+    --brand: #888;
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 14px;
+    align-items: center;
+    padding: 12px 16px 12px 12px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--brand);
+    border-radius: 10px;
+    color: inherit;
+    text-decoration: none;
+  }
+  a.link:hover { border-color: var(--brand); }
+  a.link:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+
+  .pfp {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--line);
+    border: 2px solid var(--brand);
+    display: block;
+  }
+  .name { font-weight: 600; font-size: 1.05rem; line-height: 1.2; }
+  .id {
+    color: var(--muted);
+    font-size: 0.92rem;
+    overflow-wrap: anywhere;
+  }
+
+  footer { margin-top: 40px; color: var(--muted); font-size: 0.85rem; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    a.link { transition: border-color .15s ease, transform .15s ease; }
+    a.link:hover { transform: translateX(4px); }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <!-- EDIT: your name and tagline -->
+    <h1>Harshit Kumar</h1>
+    <p class="tagline">Films, shows, songs and code. Find me on these.</p>
+  </header>
+
+  <!-- EDIT: change href, name or id text for any row. Add or remove <li> blocks freely. -->
+  <ul>
+    <li>
+      <a class="link" style="--brand:#7bd88f" href="https://github.com/harshit-kumar-67" target="_blank" rel="noopener noreferrer">
+        <img class="pfp" src="web_pfp/github.jpg" alt="" width="44" height="44">
+        <span><span class="name">GitHub</span><br><span class="id">@harshit-kumar-67</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="link" style="--brand:#ff8a4c" href="https://boxd.it/eaC6t" target="_blank" rel="noopener noreferrer">
+        <img class="pfp" src="web_pfp/letterboxd.jpg" alt="" width="44" height="44">
+        <span><span class="name">Letterboxd</span><br><span class="id">boxd.it/eaC6t</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="link" style="--brand:#5cc8ff" href="https://serializd.com/user/iloveroticism/profile" target="_blank" rel="noopener noreferrer">
+        <img class="pfp" src="web_pfp/serializd.jpg" alt="" width="44" height="44">
+        <span><span class="name">Serializd</span><br><span class="id">iloveroticism</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="link" style="--brand:#1ed760" href="https://open.spotify.com/user/31ynokkfshrretlxonwvlj4suzuy?si=d2d93cd1d3e24704" target="_blank" rel="noopener noreferrer">
+        <img class="pfp" src="web_pfp/spotify.jpg" alt="" width="44" height="44">
+        <span><span class="name">Spotify</span><br><span class="id">Open my profile</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="link" style="--brand:#ff5fa2" href="https://www.instagram.com/_harshit.k__/" target="_blank" rel="noopener noreferrer">
+        <img class="pfp" src="web_pfp/instagram.jpg" alt="" width="44" height="44">
+        <span><span class="name">Instagram</span><br><span class="id">@_harshit.k__</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="link" style="--brand:#e60023" href="https://in.pinterest.com/harshitkumar2008/" target="_blank" rel="noopener noreferrer">
+        <img class="pfp" src="web_pfp/pinterest.jpg" alt="" width="44" height="44">
+        <span><span class="name">Pinterest</span><br><span class="id">@harshitkumar2008</span></span>
+      </a>
+    </li>
+  </ul>
+
+  <footer>© <span id="y">2026</span> Harshit Kumar</footer>
+</main>
+<script>
+  document.getElementById("y").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
